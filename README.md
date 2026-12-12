@@ -9,7 +9,6 @@ This repository contains a comprehensive hands-on lab demonstrating the deployme
 The environment hosts a live **Discuz! Forum** application. To ensure strict security and separation of duties, the architecture is segmented into a Web Subnet and a Database Subnet, each protected by dedicated Security Groups. Shared storage is mounted to the web server to handle dynamic file uploads, while the database is initialized using a pre-configured custom Image.
 
 ## 🏗️ Architecture Diagram
-![Architecture Diagram](architecture.png)
 <img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/73c033ae-5c3d-40a9-920f-716c58e18415" />
 
 
